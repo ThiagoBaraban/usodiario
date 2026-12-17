@@ -1,0 +1,8 @@
+Coloque aqui os seus áudios (mp3) com estes nomes exatos:
+
+  bora-treinar.mp3     -> toca quando o balão diz "Bora treinar!"
+  aumentar-peso.mp3    -> toca quando o balão diz "Pode aumentar esse peso aí!"
+
+Use apenas gravações que você tem direito de usar (por exemplo, você mesmo ou um amigo imitando um patinho).
+Se o arquivo não existir, o app usa a voz de pato sintética do celular.
+Depois de adicionar, publique a pasta de novo.
